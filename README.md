@@ -204,8 +204,6 @@ Ensure `report.py` loads `scan_results/<project>/virustotal.json` and renders it
 
 ## Security Notes
 
-- Never commit `.env`, `ctem.db`, generated reports, or sensitive scan results.
-- Add `.env`, `.venv/`, `venv/`, `ctem.db`, `scan_results/`, and `reports/` to `.gitignore`.
 - Respect rate limits and authorization boundaries.
 - Review findings manually before acting on them.
 

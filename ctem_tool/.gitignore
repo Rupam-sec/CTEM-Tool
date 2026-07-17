@@ -1,0 +1,24 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local database
+ctem.db
+
+# Scan output
+scan_results/*
+!scan_results/.gitkeep
+
+# Reports
+reports/*
+!reports/.gitkeep
